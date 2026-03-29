@@ -1,0 +1,6 @@
+{
+  "pythonPackageManager": "pip",
+  "virtualEnv": ".venv",
+  "requirementsFile": "requirements.txt",
+  "pyprojectToml": false
+}
