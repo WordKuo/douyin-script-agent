@@ -129,7 +129,7 @@ class ViralGenerator:
         # 分析情绪倾向
         if any(word in user_input for word in ['简单', '容易', '快速']):
             analysis['difficulty'] = 'easy'
-        elif any(word in user_input for word in '困难', '复杂', '麻烦'):
+        elif any(word in user_input for word in ['困难', '复杂', '麻烦']):
             analysis['difficulty'] = 'hard'
         else:
             analysis['difficulty'] = 'medium'
